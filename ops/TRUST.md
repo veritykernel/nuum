@@ -1,6 +1,10 @@
 # Bootstrap trust preconditions
 
-`bootstrap_v2.sh` is a privileged Hetzner, Cloudflare, Caddy, and Storage Box operation. Source review and CI do not authorize replaying it on an installed host.
+`bootstrap_v2.sh` is a legacy privileged Hetzner, Cloudflare, Caddy, and Storage
+Box operation. The current VCE Data Lake archive destination is VCE TrueNAS;
+this bootstrap is outside that selected route. Source review and CI do not
+authorize replaying it on an installed host. The conditions below apply only if
+a separate non-VCE owner selects and admits that legacy operation.
 
 Before any run, the host owner must provide an absolute `NUUM_KNOWN_HOSTS` file with independently verified SSH public keys for the configured `op`, `orc`, and `lake` aliases. The script requires those entries, uses that file alone, and rejects first-use trust. Obtain the fingerprints through the server issuer or an independent console channel; `ssh-keyscan` alone does not authenticate a host.
 

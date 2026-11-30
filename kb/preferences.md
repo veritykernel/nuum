@@ -6,7 +6,8 @@
 - Host aliases: op/orc/lake; user=monkey
 - Exec failover: Floating IP, primary=orc, standby=op
 - Relay TLS: CF Origin Cert + AOP; SSL=Strict
-- Storage Box: key-based mount on lake
+- VCE Data Lake archive: VCE TrueNAS; the old Storage Box mount on `lake` is
+  historical and is not selected for VCE.
 - Infra: Ubuntu 24.04 LTS
 
 # GitHub
